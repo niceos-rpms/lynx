@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "patches": 3,
+    "sources": 1,
+    "total": 4
+  },
+  "items": [
+    {
+      "dst_name": "lynx2.9.2.tar.bz2",
+      "gost12": "f7f3a86f8e4b185e6ddce4c2eb60fdc78b9212bd8c9ce5e7448c30a9b15e969f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lynx2.9.2.tar.bz2",
+      "remote_url": "https://invisible-island.net/archives/lynx/tarballs/lynx2.9.2.tar.bz2",
+      "sha256": "7374b89936d991669e101f4e97f2c9592036e1e8cdaa7bafc259a77ab6fb07ce",
+      "size": 2783769,
+      "token": "https://invisible-island.net/archives/lynx/tarballs/lynx2.9.2.tar.bz2",
+      "wanted": "lynx2.9.2.tar.bz2"
+    },
+    {
+      "dst_name": "lynx-2.8.9-niceos.patch",
+      "gost12": "66e70bc142d63c5bd26d2776a3be21410103f35324a04ae42ac3e1763b1dc668",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "lynx-2.8.9-niceos.patch",
+      "remote_url": null,
+      "sha256": "257b622b3d1e1b4438d58788a5263eabd6bdc9d2a47e2450014b2a2b646cc31c",
+      "size": 4927,
+      "token": "lynx-2.8.9-niceos.patch",
+      "wanted": "lynx-2.8.9-niceos.patch"
+    },
+    {
+      "dst_name": "lynx-2.8.9-build.patch",
+      "gost12": "416ba4f64736e31cf00ca430b80de9931284fe5b6a5d3ae1e62491e868e0d4ec",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "lynx-2.8.9-build.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/lynx/raw/rawhide/f/lynx-2.8.9-build.patch",
+      "sha256": "b43f4e542699c05653be6ea057142905f6558202ef573880ee1ca78fb4855dd3",
+      "size": 6239,
+      "token": "https://src.fedoraproject.org/rpms/lynx/raw/rawhide/f/lynx-2.8.9-build.patch",
+      "wanted": "lynx-2.8.9-build.patch"
+    },
+    {
+      "dst_name": "lynx-CVE-2008-4690.patch",
+      "gost12": "9f67c73f742362831d361e9747f598bbfd2907efb75c4acaaf85383200a54715",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "lynx-CVE-2008-4690.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/lynx/raw/rawhide/f/lynx-CVE-2008-4690.patch",
+      "sha256": "f572f3d9b593eaa8b1367a36ef28d2426b34890f8b120e4297c8490ee947ccd2",
+      "size": 2049,
+      "token": "https://src.fedoraproject.org/rpms/lynx/raw/rawhide/f/lynx-CVE-2008-4690.patch",
+      "wanted": "lynx-CVE-2008-4690.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lynx",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.9.2-1",
+    "name": "lynx",
+    "release": "1",
+    "version": "2.9.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lynx.spec",
+    "gost12": "48cadd263776a75d52bdf2ef9bb60070a5b16b933416e3f661ae27b0128657bd",
+    "preprocessed_sha256": "ba89a69daef8fc6dfad4663290b5185fbc15fb84024f0e6f40f13005905b0c24",
+    "sha256": "034dbc7e9fc46838f74f710f6c9901a8a82453330b78f4df269f0106b4c799ee"
+  }
+}

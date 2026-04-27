@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lynx.invisible-island.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "lynx",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lynx"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.9.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "034dbc7e9fc46838f74f710f6c9901a8a82453330b78f4df269f0106b4c799ee"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "44b2cfc61f868bea82a3b2aa0f0c881a220249d77b0f8806e9685fe12b0a1a62"
+        }
+      ],
+      "purl": "pkg:rpm/lynx@2.9.2-1",
+      "type": "library",
+      "version": "2.9.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7374b89936d991669e101f4e97f2c9592036e1e8cdaa7bafc259a77ab6fb07ce"
+        }
+      ],
+      "name": "lynx2.9.2.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://invisible-island.net/archives/lynx/tarballs/lynx2.9.2.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lynx2.9.2.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "257b622b3d1e1b4438d58788a5263eabd6bdc9d2a47e2450014b2a2b646cc31c"
+        }
+      ],
+      "name": "lynx-2.8.9-niceos.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "lynx-2.8.9-niceos.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lynx-2.8.9-niceos.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b43f4e542699c05653be6ea057142905f6558202ef573880ee1ca78fb4855dd3"
+        }
+      ],
+      "name": "lynx-2.8.9-build.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lynx/raw/rawhide/f/lynx-2.8.9-build.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lynx-2.8.9-build.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f572f3d9b593eaa8b1367a36ef28d2426b34890f8b120e4297c8490ee947ccd2"
+        }
+      ],
+      "name": "lynx-CVE-2008-4690.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lynx/raw/rawhide/f/lynx-CVE-2008-4690.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lynx-CVE-2008-4690.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lynx.invisible-island.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "lynx",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lynx"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.9.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "034dbc7e9fc46838f74f710f6c9901a8a82453330b78f4df269f0106b4c799ee"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "44b2cfc61f868bea82a3b2aa0f0c881a220249d77b0f8806e9685fe12b0a1a62"
+        }
+      ],
+      "purl": "pkg:rpm/lynx@2.9.2-1",
+      "type": "library",
+      "version": "2.9.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
